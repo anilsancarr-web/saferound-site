@@ -1,0 +1,12 @@
+:root { --ink: #0a0a0a; --ink2: #5a5a5a; --rule: #bdbdbd; --ground: #ffffff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.55 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+header { background: var(--ink); color: #fff; padding: 28px 20px; }
+header a { color: #fff; text-decoration: none; font-weight: 800; font-size: 22px; }
+main { max-width: 720px; margin: 0 auto; padding: 8px 20px 64px; }
+h1 { font-size: 34px; line-height: 1.1; letter-spacing: -0.02em; margin: 32px 0 8px; }
+h2 { font-size: 22px; margin: 36px 0 8px; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+p, li { margin: 10px 0; }
+.meta { color: var(--ink2); }
+a { color: var(--ink); }
+nav { display: flex; gap: 20px; flex-wrap: wrap; padding: 20px 0; border-top: 1px solid var(--rule); margin-top: 48px; }
